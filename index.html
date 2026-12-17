@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вкусно.Рядом — доставка еды</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#top">Вкусно.Рядом</a>
+    <nav><a href="#pizza">Пицца</a><a href="#burger">Бургеры</a><a href="#cake">Десерты</a></nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>Доставим за 30 минут</h1>
+        <p>Горячая пицца, сочные бургеры и десерты до двери.</p>
+        <a class="btn" href="#pizza">Смотреть меню</a>
+      </div>
+      <div class="hero-pic"><span class="badge">−20%</span><div class="pizza"></div></div>
+    </div>
+
+    <section id="pizza">
+      <h2>Пицца</h2>
+      <div class="grid">
+      <article class="card">
+        <div class="pic"><div class="pizza"></div></div>
+        <h3>Маргарита</h3>
+        <p>Томаты, моцарелла, базилик</p>
+        <div class="row"><strong>450 сом</strong><a class="btn" href="#order">Выбрать</a></div>
+      </article>
+      <article class="card">
+        <div class="pic"><div class="pizza"></div></div>
+        <h3>Пепперони</h3>
+        <p>Тонкое тесто и острая колбаска</p>
+        <div class="row"><strong>520 сом</strong><a class="btn" href="#order">Выбрать</a></div>
+      </article>
+      <article class="card">
+        <div class="pic"><div class="pizza"></div></div>
+        <h3>Четыре сыра</h3>
+        <p>Нежный сливочный соус</p>
+        <div class="row"><strong>560 сом</strong><a class="btn" href="#order">Выбрать</a></div>
+      </article>
+      </div>
+    </section>
+    <section id="burger">
+      <h2>Бургеры</h2>
+      <div class="grid">
+      <article class="card">
+        <div class="pic"><div class="burger"></div></div>
+        <h3>Чизбургер</h3>
+        <p>Говядина и сыр чеддер</p>
+        <div class="row"><strong>320 сом</strong><a class="btn" href="#order">Выбрать</a></div>
+      </article>
+      <article class="card">
+        <div class="pic"><div class="burger"></div></div>
+        <h3>Чикенбургер</h3>
+        <p>Курица и свежий салат</p>
+        <div class="row"><strong>290 сом</strong><a class="btn" href="#order">Выбрать</a></div>
+      </article>
+      <article class="card">
+        <div class="pic"><div class="burger"></div></div>
+        <h3>Двойной</h3>
+        <p>Две котлеты и фирменный соус</p>
+        <div class="row"><strong>430 сом</strong><a class="btn" href="#order">Выбрать</a></div>
+      </article>
+      </div>
+    </section>
+    <section id="cake">
+      <h2>Десерты</h2>
+      <div class="grid">
+      <article class="card">
+        <div class="pic"><div class="cake"></div></div>
+        <h3>Капкейк</h3>
+        <p>Ягодный крем</p>
+        <div class="row"><strong>180 сом</strong><a class="btn" href="#order">Выбрать</a></div>
+      </article>
+      <article class="card">
+        <div class="pic"><div class="cake"></div></div>
+        <h3>Чизкейк</h3>
+        <p>Клубничный соус</p>
+        <div class="row"><strong>240 сом</strong><a class="btn" href="#order">Выбрать</a></div>
+      </article>
+      <article class="card">
+        <div class="pic"><div class="cake"></div></div>
+        <h3>Брауни</h3>
+        <p>Тёмный шоколад</p>
+        <div class="row"><strong>200 сом</strong><a class="btn" href="#order">Выбрать</a></div>
+      </article>
+      </div>
+    </section>
+
+    <section id="order">
+      <h2>Оформление заказа</h2>
+      <form>
+        <label>Блюдо <select name="dish"><option>Маргарита, 450 сом</option><option>Пепперони, 520 сом</option><option>Четыре сыра, 560 сом</option><option>Чизбургер, 320 сом</option><option>Чикенбургер, 290 сом</option><option>Двойной, 430 сом</option><option>Капкейк, 180 сом</option><option>Чизкейк, 240 сом</option><option>Брауни, 200 сом</option></select></label>
+        <label>Адрес <input name="address" required placeholder="Улица, дом, квартира"></label>
+        <label>Телефон <input type="tel" name="phone" required placeholder="+996 ___ ___ ___"></label>
+        <button class="btn" type="submit">Заказать</button>
+      </form>
+    </section>
+  </main>
+  <footer>Учебный проект «Вкусно.Рядом»</footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+:root { --orange:#ff7305; --plum:#3b1f4e; --cream:#fff4e6; --yellow:#ffc43d; --pink:#ff5c8a; --green:#1e8e4a; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: var(--cream); color: var(--plum); }
+a { color: inherit; text-decoration: none; }
+h1 { font-size: 3rem; margin: 0; line-height: 1.1; }
+
+.header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 16px 24px; background: var(--plum); color: #fff;
+
+  position: sticky; top: 0; z-index: 10; }
+.logo { font-size: 1.4rem; font-weight: 700; }
+nav { display: flex; gap: 20px; }
+nav a:hover { color: var(--yellow); }
+
+main { max-width: 1100px; margin: 0 auto; padding: 24px; }
+section { scroll-margin-top: 100px; margin-top: 48px; }
+
+.btn { display: inline-block; padding: 12px 24px; margin-top: 8px; border: 2px solid var(--orange); border-radius: 30px;
+  background: var(--orange); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.btn:hover { background: #fff; color: var(--orange); }
+
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center;
+  background: var(--yellow); border-radius: 32px; padding: 48px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+.hero-pic { position: relative; justify-self: center; }
+.badge { position: absolute; top: -10px; right: -10px; z-index: 1; padding: 10px 14px;
+  background: var(--green); color: #fff; border-radius: 50%; font-weight: 700; line-height: 2; }
+
+.card { display: flex; flex-direction: column; padding: 16px; background: #fff; border-radius: 20px; }
+.card h3 { margin: 12px 0 0; }
+.row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
+.pic { display: grid; place-items: center; height: 170px; background: var(--cream); border-radius: 14px; }
+
+.pizza { width: 130px; height: 130px; border-radius: 50%; border: 10px solid #e8a24a;
+  background:
+    radial-gradient(circle at 30% 30%, #d93a2b 10px, transparent 11px),
+    radial-gradient(circle at 68% 35%, #d93a2b 10px, transparent 11px),
+    radial-gradient(circle at 45% 70%, #d93a2b 10px, transparent 11px),
+    var(--yellow); }
+.hero .pizza { width: 220px; height: 220px; border-color: #c97f2e; background-color: #ffe08a; }
+.burger { width: 130px; height: 100px; border-radius: 60px 60px 20px 20px;
+  background: linear-gradient(#e8a24a 42%, var(--green) 42% 55%, #6b3524 55% 76%, #e8a24a 76%); }
+.cake { position: relative; width: 80px; height: 60px; margin-top: 40px; background: var(--plum); border-radius: 0 0 14px 14px; }
+.cake::before { content: ""; position: absolute; width: 110px; height: 55px; left: -15px; top: -38px; background: var(--pink); border-radius: 50%; }
+.cake::after { content: ""; position: absolute; width: 22px; height: 22px; left: 29px; top: -50px; background: #d93a2b; border-radius: 50%; }
+
+form { display: grid; gap: 14px; max-width: 480px; padding: 24px; background: #fff; border-radius: 20px; }
+label { display: grid; gap: 6px; font-weight: 700; }
+input, select { width: 100%; padding: 12px; font: inherit; border: 2px solid #eadccb; border-radius: 12px; }
+footer { padding: 24px; text-align: center; }
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .hero, .grid { grid-template-columns: 1fr; }
+  .hero { padding: 24px; text-align: center; }
+  h1 { font-size: 2rem; }
+  .header { justify-content: center; }
+}
